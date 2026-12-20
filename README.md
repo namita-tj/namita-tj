@@ -2,11 +2,11 @@
 
 <img src="assets/namita.png" width="190" alt="Namita's kawaii developer avatar">
 
-# ୨୧ Hi, I'm Namita!
+# Hi, I'm Namita
 
-### AI Engineer · From experimentation to application
+### AI Engineer · Stuttgart, Germany
 
-*Building AI that's useful, explainable, and reliable.*
+*AI that is reliable, explainable and useful.*
 
 <br>
 
@@ -24,121 +24,30 @@
 
 </div>
 
-## 🌷 About me
 
-Hello, world! I'm a Computer Science graduate from TH Bingen, specialising in Artificial Intelligence and Machine Learning.
+## About me
 
-Coming from a test automation background, I enjoy building systems that combine the precision of traditional software with the flexibility of AI.
+I'm a Computer Science graduate (B.Sc., TH Bingen) focused on AI and machine learning. I come from test automation, so I ask "how do I know this works?" before I ask how clever it is. I'm looking for an entry-level AI engineer role in Germany.
 
-- 🎓 B.Sc. Computer Science · Thesis grade: 1.0
-- 🌍 German (C1) · English · Tamil
-- 🧠 Interested in Generative AI, Explainable AI and intelligent systems
-- 🛠️ Focused on taking AI ideas from experimentation to reliable software.
+My Bachelor thesis (grade 1.0), written with MinoriLabs, asks whether timesheet data can show where a team's unwritten knowledge sits. It can point to events worth discussing, but not reliably to the people who hold the knowledge.
 
-## 🧋 Featured projects
+German (C1) · English · Tamil
 
-*Some things I've built, experimented with, and learned from.*
+## What I'm building
 
-<table>
-<tr>
-<td width="33%" valign="top">
+**[workflow-intelligence-hitl](https://github.com/namita-tj/workflow-intelligence-hitl)** is my thesis. Clustering and anomaly detection on timesheets, then expert review with explanations from a local LLM. An expert explained all 6 candidate cases by operational causes, none by tribal knowledge. That negative result is part of the findings. A prompt fix cut decision drift from 46.7% to 0%.
 
-<div align="center">
+**[invoice-guard-agent](https://github.com/namita-tj/invoice-guard-agent)** checks invoices for small businesses: duplicates and changed bank details. It has a CORD receipt benchmark, evals, Langfuse tracing, an MCP server, FastAPI, Docker, and a CI image build pushed to AWS ECR. On CORD, the OCR pipeline scored 21.3% field accuracy against 25.7% for a regex baseline (95 photos). With a local vision model on 30 receipts it reached 58.1%, against 46.5% without vision.
 
-### 🤖
-**Hardware Test Automation**
+**[spam-filter-api](https://github.com/namita-tj/spam-filter-api)** is a DistilBERT classifier with 99.3% validation accuracy, live on Azure Container Apps (Bicep, OIDC deploys, App Insights). On modern, legitimate emails it had 28.9% false positives, so I'm working on explainability and robustness.
 
-<img src="https://img.shields.io/badge/Tkinter-6E8F4E?style=flat-square" alt="Tkinter"> <img src="https://img.shields.io/badge/Python-331E18?style=flat-square&logo=python&logoColor=FBB019" alt="Python">
+**[table-rag](https://github.com/namita-tj/table-rag)**: RAG over tables. Earlier: RAG over a 151-page technical PDF (YOLO, PaddleOCR, FAISS, 87% on my evaluation) and a desktop tool that cut hardware testing from 52.5 to 7.5 hours for 45 users.
 
-</div>
+Smaller experiments: [sycophancy](https://github.com/namita-tj/sycophancy) (when models agree instead of answering) and [rope_playground](https://github.com/namita-tj/rope_playground).
 
-Automating hardware tests through a desktop application with serial communication and OCR.
+Currently learning: agent evaluation, tracing, MCP, and deploying on Azure and AWS.
 
-**Impact**
-
-- 45 users
-- 52.5h → 7.5h testing time
-- ~€4,120 savings
-
-</td>
-<td width="33%" valign="top">
-
-<div align="center">
-
-### 📚
-**Technical PDF RAG**
-
-<img src="https://img.shields.io/badge/RAG-D9707F?style=flat-square" alt="RAG"> <img src="https://img.shields.io/badge/FAISS-331E18?style=flat-square" alt="FAISS">
-
-</div>
-
-Retrieving information from complex technical PDFs using OCR, embeddings, vector search and LLMs.
-
-**Highlights**
-
-- 151-page technical document
-- YOLO + PaddleOCR
-- MiniLM + FAISS + Gemma
-- 87% evaluation result
-
-</td>
-<td width="33%" valign="top">
-
-<div align="center">
-
-### 🧠
-**Sycophancy Detection**
-
-<img src="https://img.shields.io/badge/LLMs-6E8F4E?style=flat-square" alt="LLMs"> <img src="https://img.shields.io/badge/FastAPI-331E18?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI">
-
-</div>
-
-An explainability-focused API for evaluating when language models agree with users instead of providing independent answers.
-
-**Highlights**
-
-- `/evaluate`
-- `/compare`
-- `/reports`
-- 62 automated tests
-
-</td>
-</tr>
-</table>
-
-<details>
-<summary>🔍 Explore project details & technical decisions</summary>
-
-### 01 · Hardware Test Automation
-
-A desktop application developed to automate hardware testing workflows.
-
-- Python, Tkinter, RS232 serial communication and OCR
-- Automated test execution and result processing
-- Reduced testing time from 52.5 to 7.5 hours
-- Designed for practical use by 45 engineers
-
-### 02 · Technical PDF RAG
-
-An applied AI project exploring information extraction and retrieval from complex technical documentation.
-
-- YOLO and PaddleOCR for document processing
-- MiniLM embeddings and FAISS vector search
-- Gemma for answer generation
-- Evaluated on a 151-page technical document
-
-### 03 · Sycophancy Detection & Explainability
-
-An API-based project exploring the reliability and behaviour of LLMs.
-
-- Evaluate model responses for sycophantic behaviour
-- Compare responses and model behaviour
-- Generate structured evaluation reports
-- Automated test coverage across the API
-
-</details>
-
-## 🧸 Developer toolbox
+## Toolbox
 
 *Tools and technologies I work with.*
 
@@ -173,63 +82,7 @@ An API-based project exploring the reliability and behaviour of LLMs.
 
 </details>
 
-## 💡 Engineering principles
 
-The principles that guide how I approach software and AI engineering.
+## Outside the terminal
 
-| Principle | How I apply it |
-|:--|:--|
-| **Evidence over assumptions** | Measure, test and validate before making claims. |
-| **Reliability by design** | Build for edge cases, uncertainty and failure. |
-| **Human-centred AI** | Keep human oversight where automated decisions need validation. |
-| **Reproducibility** | Prefer traceable experiments, documented decisions and automated tests. |
-| **Practical engineering** | Optimise for real-world usefulness, not just impressive demos. |
-
-## 🌱 Currently exploring
-
-<details>
-<summary>🧠 Generative AI & LLMs</summary>
-
-- RAG evaluation and retrieval quality
-- LLM reliability and hallucination detection
-- Sycophancy and model behaviour
-- Small open-source language models
-- AI agents and tool use
-
-</details>
-
-<details>
-<summary>🔬 Machine Learning & Explainability</summary>
-
-- Model interpretability and explainability
-- Feature importance and decision analysis
-- Anomaly detection
-- Model evaluation and error analysis
-
-</details>
-
-<details>
-<summary>🏗️ Software Engineering</summary>
-
-- System design and architecture
-- Backend engineering and API design
-- Testing and continuous integration
-- Production-ready AI applications
-
-</details>
-
-## 🌙 Outside the terminal
-
-My first tool in production ran hardware tests through the night, so engineers didn't have to.
-
-I like building things that give people their time back.
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=soft&color=F9E8DC&height=3" width="75%">
-
-### Thanks for stopping by! ♡
-
-<img src="https://img.shields.io/badge/made_with-♡_and_Python-D9707F?style=flat-square" alt="Made with love and Python">
-
-</div>
+My first tool in production ran hardware tests through the night, so engineers didn't have to. I like building things that give people their time back.
