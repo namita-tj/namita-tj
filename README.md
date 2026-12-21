@@ -1,11 +1,9 @@
 <div align="center">
 
 <!-- HERO BANNER -->
-<img src="assets/banner.png" width="100%" alt="Namita — AI Engineer">
+<img src="assets/banner.png" width="85%" alt="Hi, I'm Namita">
 
 <br><br>
-
-# Hi, I'm Namita
 
 ### AI Engineer · Stuttgart, Germany
 
