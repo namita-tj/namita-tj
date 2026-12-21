@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- HERO BANNER -->
-<img src="assets/banner.png" width="85%" alt="Hi, I'm Namita">
+<img src="assets/banner.png" width="100%" alt="Hi, I'm Namita">
 
 <br><br>
 
