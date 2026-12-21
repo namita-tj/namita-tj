@@ -23,7 +23,7 @@
 
 <br>
 
-<img src="assets/divider-checks.png" width="100%" alt="">
+<img src="assets/divider-checks.png" width="100%" height="32" alt="">
 
 <br>
 
@@ -37,7 +37,7 @@ My Bachelor thesis (grade 1.0), written with MinoriLabs, asks whether timesheet 
 
 <br>
 
-<img src="assets/divider-waves.png" width="100%" alt="">
+<img src="assets/divider-waves.png" width="100%" height="32" alt="">
 
 <br>
 
@@ -71,7 +71,7 @@ My Bachelor thesis (grade 1.0), written with MinoriLabs, asks whether timesheet 
 
 <br>
 
-<img src="assets/divider-geo.png" width="100%" alt="">
+<img src="assets/divider-geo.png" width="100%" height="32" alt="">
 
 <br>
 
@@ -87,7 +87,7 @@ My Bachelor thesis (grade 1.0), written with MinoriLabs, asks whether timesheet 
 
 <br>
 
-<img src="assets/divider-checks.png" width="100%" alt="">
+<img src="assets/divider-checks.png" width="100%" height="32" alt="">
 
 <br>
 
